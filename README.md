@@ -38,3 +38,4 @@ Report bugs through [GitHub Issues](https://github.com/fevegit/0input/issues). I
 
 0input is proprietary, closed-source software. All rights reserved.
 
+<p align="center"><sub>0input. Made for gaming.</sub></p>
