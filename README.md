@@ -1,7 +1,6 @@
 <h1 align="center">0input.</h1>
 
-<p align="center"><strong>Less distraction. More game.</strong></p>
-<p align="center">A lightweight gaming optimization utility for Windows.</p>
+<p align="center">One-click gaming optimization for Windows.</p>
 
 <p align="center">
   <a href="https://github.com/fevegit/0input/releases/latest"><img alt="Download latest release" src="https://img.shields.io/badge/Download-Latest%20release-24292f?style=for-the-badge&logo=github"></a>
@@ -39,4 +38,3 @@ Report bugs through [GitHub Issues](https://github.com/fevegit/0input/issues). I
 
 0input is proprietary, closed-source software. All rights reserved.
 
-<p align="center"><sub>0input. — Made for gaming.</sub></p>
