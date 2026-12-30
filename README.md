@@ -13,11 +13,11 @@
 
 0input is designed to make switching between everyday use and gaming straightforward, without complicated configuration.
 
-- **One-click control** — enable or disable gaming optimizations.
-- **Reversible changes** — restore your previous settings.
-- **Portable** — no traditional installer required.
-- **Automatic updates** — receive new versions directly through the application.
-- **System tray integration** — keep the application accessible.
+- **One-click control**: enable or disable gaming optimizations.
+- **Reversible changes**: restore your previous settings.
+- **Portable**: no traditional installer required.
+- **Automatic updates**: receive new versions directly through the application.
+- **System tray integration**: keep the application accessible.
 
 ## Getting started
 
