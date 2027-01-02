@@ -1,73 +1,98 @@
-# 0input. — Gaming optimization for Windows
+<div align="center">
+  <img src="assets/0input.png" width="100" alt="0input. logo">
 
-**Version 0.1.25** · [Download the official portable package](https://github.com/fevegit/0input/releases/latest/download/0input-portable.zip) · [Release notes](https://github.com/fevegit/0input/releases/tag/v0.1.25)
+  <h1>0input.</h1>
+  <p><strong>Your PC. Your gaming mode.</strong></p>
+  <p>Lightweight, reversible gaming optimization for Windows.</p>
+  <a href="https://github.com/fevegit/0input/releases/latest/download/0input-portable.zip"><img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS-242424?style=for-the-badge&logo=windows" alt="Download for Windows"></a>
+  <a href="https://github.com/fevegit/0input/releases/latest"><img src="https://img.shields.io/github/v/release/fevegit/0input?style=for-the-badge&color=242424" alt="Latest release"></a>
+  <p><a href="#english">English</a> · <a href="#español">Español</a> · <a href="https://github.com/fevegit/0input/issues">Support</a></p>
+</div>
 
-0input makes it quick to switch between everyday Windows use and gaming. Gaming Mode applies reversible changes and keeps the app available from the system tray.
+---
 
-## Install and activate
+## English
 
-1. Download and extract the ZIP from the official release.
-2. Run `0input.exe` and approve the Windows UAC prompt to install the protected core and startup task.
-3. Enter your license key while online. Keep the key private.
-4. Open 0input from the tray and enable Gaming Mode when you need it.
+Switch between everyday Windows use and gaming without manually undoing your settings.
 
-Gaming Mode temporarily closes Windows Explorer (desktop, taskbar, and open Explorer windows). Save work first. 0input attempts to restore the original state when Gaming Mode ends. Compatibility with individual games and anti-cheat software has not been certified.
+| Feature | What it does |
+| --- | --- |
+| Gaming Mode | Applies reversible system changes on demand. |
+| Display control | Toggle selected displays and restore your setup. |
+| Global shortcuts | Control gaming mode, displays and the app from your keyboard. |
+| Lightweight interface | Native Rust application with a low-overhead software renderer. |
+| System tray | Keep controls accessible without leaving the main window open. |
+| Automatic updates | Verify signed update manifests and executable integrity. |
 
-A valid license can continue offline for up to 30 minutes before 0input restores settings and blocks Gaming Mode. Reinstalling on the same Windows installation preserves the device identity; enter the same license key again. If Windows is reinstalled or the PC changes, contact support to unlink the license. Never post a license key in an issue.
+### Get started
 
-## Windows and display setting
+1. [Download the official ZIP](https://github.com/fevegit/0input/releases/latest/download/0input-portable.zip) and extract it.
+2. Run `0input.exe` and approve UAC to install the application.
+3. Enter your license key while connected to the Internet.
+4. Open 0input from the system tray and configure your gaming setup.
 
-Requires 64-bit Windows. The display reconnection animation option requires Windows 11 build 22621.3807 or later and a Windows restart to take effect. Compatibility with other Windows versions, antivirus products, and anti-cheat systems is not certified.
+**Latest release:** [Downloads and release notes](https://github.com/fevegit/0input/releases/latest).
 
-## Download security
+<details>
+<summary>Requirements, safety and licensing</summary>
 
-The updater verifies an ECDSA-signed manifest, the payload size, and the executable SHA-256. The executable does not have an Authenticode signature, so Windows may identify its publisher as unknown. Verify the SHA-256 listed with the release. Do not bypass SmartScreen or antivirus protections; stop and contact support if Windows blocks the download or you are unsure.
+- Requires 64-bit Windows. Display reconnection animation control requires Windows 11 build 22621.3807 or later and a restart.
+- Gaming Mode temporarily closes Windows Explorer (desktop, taskbar and Explorer windows). Save work first. The app attempts to restore the original state when Gaming Mode ends.
+- Compatibility with specific games, anti-cheat systems, antivirus products and other Windows versions is not certified.
+- A valid license can work offline for up to 30 minutes; afterwards, settings are restored and Gaming Mode is blocked.
+- Reinstalling the app on the same Windows installation preserves device identity. Enter your key again. For a new PC or Windows reinstall, contact support to unlink the license.
+- Updates verify an ECDSA-signed manifest, payload size and SHA-256. The executable is not Authenticode-signed; Windows may show an unknown publisher. Verify the release checksum and do not bypass security protections. Contact support if blocked.
+- To uninstall, exit from the tray and run `Desinstalar.cmd` from the extracted ZIP with UAC approval. This removes the app, startup task, preferences and local license permission, while retaining the non-exportable device identity.
 
-## Uninstall
+</details>
 
-Close 0input from its tray menu, run `Desinstalar.cmd` from the extracted package, and approve UAC. The uninstall removes the app, startup task, preferences, and local permission while retaining the non-exportable device identity for reactivation on the same Windows installation.
+---
 
-## Support
+## Español
 
-Report issues with the app and Windows versions through [GitHub Issues](https://github.com/fevegit/0input/issues). Do not include license keys, personal information, or private logs.
+Alterna entre el uso diario de Windows y tus sesiones de juego sin tener que revertir los ajustes manualmente.
 
-## 0input. — optimización de juegos para Windows
+| Función | Qué hace |
+| --- | --- |
+| Gaming Mode | Aplica cambios reversibles en el sistema. |
+| Control de pantallas | Activa o desactiva monitores seleccionados y restaura tu configuración. |
+| Atajos globales | Controla el modo gaming, las pantallas y la aplicación desde el teclado. |
+| Interfaz ligera | Aplicación nativa en Rust con renderizado software de bajo consumo. |
+| Bandeja del sistema | Accede a los controles sin mantener abierta la ventana principal. |
+| Actualizaciones automáticas | Verifica la firma del manifiesto y la integridad del ejecutable. |
 
-**Versión 0.1.25** · [Descargar el paquete portátil oficial](https://github.com/fevegit/0input/releases/latest/download/0input-portable.zip) · [Notas de versión](https://github.com/fevegit/0input/releases/tag/v0.1.25)
+### Instalación
 
-0input permite alternar entre el uso diario de Windows y los juegos. Gaming Mode aplica cambios reversibles y deja la aplicación disponible en la bandeja del sistema.
+1. [Descarga el ZIP oficial](https://github.com/fevegit/0input/releases/latest/download/0input-portable.zip) y extráelo.
+2. Ejecuta `0input.exe` y acepta UAC para instalar la aplicación.
+3. Introduce tu licencia con conexión a Internet.
+4. Abre 0input desde la bandeja y configura tu modo gaming.
 
-### Instalar y activar
+**Última versión:** [Descargas y novedades](https://github.com/fevegit/0input/releases/latest).
 
-1. Descarga y extrae el ZIP de la release oficial.
-2. Ejecuta `0input.exe` y acepta el aviso UAC de Windows para instalar el núcleo protegido y la tarea de inicio.
-3. Introduce tu clave de licencia con conexión a Internet. Mantén la clave en privado.
-4. Abre 0input desde la bandeja y activa Gaming Mode cuando lo necesites.
+<details>
+<summary>Requisitos, seguridad y licencias</summary>
 
-Gaming Mode cierra temporalmente el Explorador de Windows (escritorio, barra de tareas y ventanas del Explorador). Guarda tu trabajo antes de activarlo. 0input intenta restaurar el estado original al terminar Gaming Mode. No se ha certificado la compatibilidad con juegos ni sistemas anticheat concretos.
+- Requiere Windows de 64 bits. El control de animaciones de reconexión de pantallas requiere Windows 11 build 22621.3807 o posterior y reiniciar Windows.
+- Gaming Mode cierra temporalmente el Explorador de Windows (escritorio, barra de tareas y ventanas del Explorador). Guarda tu trabajo antes. La aplicación intenta restaurar el estado original al terminar.
+- No se ha certificado la compatibilidad con juegos, anticheats, antivirus u otras versiones de Windows concretas.
+- Una licencia válida funciona sin conexión hasta 30 minutos; después se restauran los ajustes y se bloquea Gaming Mode.
+- Reinstalar la aplicación en la misma instalación de Windows conserva la identidad del dispositivo. Introduce de nuevo tu clave. Si cambias de PC o reinstalas Windows, contacta con soporte para desvincular la licencia.
+- Las actualizaciones verifican un manifiesto firmado con ECDSA, el tamaño y el SHA-256. El ejecutable no tiene firma Authenticode; Windows puede mostrar un editor desconocido. Comprueba el checksum y no omitas las protecciones de seguridad. Contacta con soporte si se bloquea.
+- Para desinstalar, cierra la aplicación desde la bandeja y ejecuta `Desinstalar.cmd` del ZIP extraído, aceptando UAC. Se eliminan la aplicación, la tarea de inicio, las preferencias y el permiso local, conservando la identidad no exportable del dispositivo.
 
-Una licencia válida puede funcionar sin conexión hasta 30 minutos; después, 0input restaura los ajustes y bloquea Gaming Mode. Si reinstalas Windows en el mismo equipo, la identidad del dispositivo se conserva; introduce de nuevo la misma clave. Si reinstalas Windows o cambias de equipo, contacta con soporte para desvincular la licencia. No publiques tu clave en un issue.
+</details>
 
-### Windows y ajustes de pantalla
+---
 
-Requiere Windows de 64 bits. La opción de animaciones de reconexión de pantallas requiere Windows 11 build 22621.3807 o posterior y reiniciar Windows para aplicarse. No se ha certificado la compatibilidad con otras versiones de Windows, antivirus o anticheats.
+<div align="center">
 
-### Seguridad de descarga
+[Download / Descargar](https://github.com/fevegit/0input/releases/latest) · [Support / Soporte](https://github.com/fevegit/0input/issues)
 
-El actualizador verifica un manifiesto firmado con ECDSA, el tamaño del payload y el SHA-256 del ejecutable. El ejecutable no tiene firma Authenticode, por lo que Windows puede mostrar el editor como desconocido. Comprueba el SHA-256 publicado con la release. No omitas SmartScreen ni las protecciones del antivirus; detente y contacta con soporte si Windows bloquea la descarga o tienes dudas.
+Do not share license keys, personal information or private logs in public issues.  
+No compartas claves de licencia, datos personales ni registros privados en issues públicos.
 
-### Desinstalar
+**Proprietary closed-source software · Software propietario de código cerrado**  
+© 0input. — All rights reserved / Todos los derechos reservados.
 
-Cierra 0input desde el menú de la bandeja, ejecuta `Desinstalar.cmd` del paquete extraído y acepta UAC. La desinstalación elimina la aplicación, la tarea de inicio, las preferencias y el permiso local, pero conserva la identidad no exportable del dispositivo para reactivar la licencia en la misma instalación de Windows.
-
-### Soporte
-
-Comunica problemas con las versiones de la aplicación y Windows mediante [GitHub Issues](https://github.com/fevegit/0input/issues). No incluyas claves de licencia, datos personales ni registros privados.
-
-## License
-
-0input is proprietary closed-source software. All rights reserved.
-
-## Licencia
-
-0input es software propietario de código cerrado. Todos los derechos reservados.
+</div>
